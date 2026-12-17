@@ -6,16 +6,14 @@ import ProjectsShowcase from '../components/sections/ProjectsShowcase'
 import CommunityTeaser from '../components/sections/CommunityTeaser'
 import ClosingCTA from '../components/sections/ClosingCTA'
 import usePageMeta from '../hooks/usePageMeta'
+import { pages } from '../data/seo.js'
 
 // Homepage scroll story (docs/experience.md):
 // Hero → at a glance → divisions → footprint → projects & clients → community → enquiry.
 // (The company introduction lives on the About page, not the homepage.)
 // No "safety" or impact claims until the company supplies implemented, approved initiatives.
 export default function Home() {
-  usePageMeta(
-    null,
-    'Phakir Sarada Private Limited: mining, construction, manufacturing, transportation and industrial skill development, rooted in Odisha.',
-  )
+  usePageMeta(pages.home)
   return (
     <>
       <HeroCinematic />

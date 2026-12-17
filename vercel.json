@@ -1,3 +1,57 @@
 {
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }]
+  "trailingSlash": false,
+  "rewrites": [
+    {
+      "source": "/about",
+      "destination": "/_pages/about.html"
+    },
+    {
+      "source": "/businesses",
+      "destination": "/_pages/businesses.html"
+    },
+    {
+      "source": "/businesses/mining",
+      "destination": "/_pages/businesses/mining.html"
+    },
+    {
+      "source": "/businesses/construction",
+      "destination": "/_pages/businesses/construction.html"
+    },
+    {
+      "source": "/businesses/manufacturing",
+      "destination": "/_pages/businesses/manufacturing.html"
+    },
+    {
+      "source": "/businesses/transportation",
+      "destination": "/_pages/businesses/transportation.html"
+    },
+    {
+      "source": "/businesses/industrial-training",
+      "destination": "/_pages/businesses/industrial-training.html"
+    },
+    {
+      "source": "/projects",
+      "destination": "/_pages/projects.html"
+    },
+    {
+      "source": "/community",
+      "destination": "/_pages/community.html"
+    },
+    {
+      "source": "/locations",
+      "destination": "/_pages/locations.html"
+    },
+    {
+      "source": "/careers",
+      "destination": "/_pages/careers.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/_pages/contact.html"
+    },
+    {
+      "source": "/privacy",
+      "destination": "/_pages/privacy.html"
+    }
+  ]
 }

@@ -4,6 +4,7 @@ import { motion } from 'motion/react'
 import Container from '../components/common/Container'
 import Reveal from '../components/common/Reveal'
 import usePageMeta from '../hooks/usePageMeta'
+import { pages } from '../data/seo.js'
 import useHeroParallax from '../hooks/useHeroParallax'
 import { duration, ease, fadeIn, fadeUp, lineReveal, scaleReveal } from '../lib/motion'
 import { company, trust } from '../data/site'
@@ -30,10 +31,7 @@ const supportWays = [
 ]
 
 export default function Community() {
-  usePageMeta(
-    trust.name,
-    `${trust.name}: ${trust.tagline}. The charitable trust associated with ${company.legalName}.`,
-  )
+  usePageMeta(pages.community)
   const heroRef = useRef(null)
   const { bgY, contentY, contentOpacity } = useHeroParallax(heroRef, { bg: '30%' })
 

@@ -11,6 +11,7 @@ import EnquiryBand from '../../components/sections/EnquiryBand'
 import TrainingProgrammes from '../../components/sections/TrainingProgrammes'
 import NotFound from '../NotFound'
 import usePageMeta from '../../hooks/usePageMeta'
+import { businessPages, pages } from '../../data/seo.js'
 import useHeroParallax from '../../hooks/useHeroParallax'
 import { ease, fadeIn, fadeUp, lineReveal, scaleReveal } from '../../lib/motion'
 import { businesses, getBusiness } from '../../data/businesses'
@@ -121,7 +122,7 @@ function Hero({ business }) {
 export default function BusinessPage() {
   const { slug } = useParams()
   const business = getBusiness(slug)
-  usePageMeta(business?.name, business?.summary)
+  usePageMeta(business ? businessPages[slug] : pages.notFound)
   if (!business) return <NotFound />
 
   const others = businesses.filter((b) => b.slug !== slug)
@@ -135,10 +136,10 @@ export default function BusinessPage() {
       <section className="py-[clamp(4rem,8vw,7rem)]">
         <Container className="grid gap-12 lg:grid-cols-12">
           <Reveal className="lg:col-span-7">
-            <p className="mb-4 flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.2em] text-gold">
+            <h2 className="mb-4 flex items-center gap-3 font-body text-xs font-semibold uppercase tracking-[0.2em] text-gold">
               <span className="h-px w-8 bg-gold" aria-hidden="true" />
-              Overview
-            </p>
+              Overview<span className="sr-only">: {business.name}</span>
+            </h2>
             <p className="font-heading text-2xl font-semibold leading-snug text-navy sm:text-3xl">{business.intro}</p>
 
             {business.locationsTitle && (
@@ -169,6 +170,9 @@ export default function BusinessPage() {
                 ) : (
                   <p className="mt-3 text-sm">To be confirmed.</p>
                 )}
+                <Link to="/locations" className="mt-5 inline-block text-sm font-semibold text-navy underline decoration-gold underline-offset-4 hover:text-gold">
+                  See all our offices and locations
+                </Link>
               </div>
             )}
           </Reveal>

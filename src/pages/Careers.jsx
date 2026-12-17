@@ -4,6 +4,7 @@ import Reveal from '../components/common/Reveal'
 import SectionHeading from '../components/common/SectionHeading'
 import Button from '../components/common/Button'
 import usePageMeta from '../hooks/usePageMeta'
+import { pages } from '../data/seo.js'
 import { businesses } from '../data/businesses'
 import { offices } from '../data/site'
 
@@ -16,10 +17,7 @@ const steps = [
 ]
 
 export default function Careers() {
-  usePageMeta(
-    'Careers',
-    'Careers at Phakir Sarada Private Limited across mining, construction, manufacturing, transportation and industrial training.',
-  )
+  usePageMeta(pages.careers)
   return (
     <>
       <PageHeader

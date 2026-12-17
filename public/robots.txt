@@ -1,5 +1,5 @@
+# Allow all crawlers to fetch every page and asset (CSS, JS and images included).
 User-agent: *
 Allow: /
 
-# Add once the domain is confirmed:
-# Sitemap: https://<domain>/sitemap.xml
+Sitemap: https://www.phakirsarada.com/sitemap.xml

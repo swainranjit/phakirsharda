@@ -4,6 +4,7 @@ import Reveal from '../components/common/Reveal'
 import SectionHeading from '../components/common/SectionHeading'
 import EnquiryBand from '../components/sections/EnquiryBand'
 import usePageMeta from '../hooks/usePageMeta'
+import { pages } from '../data/seo.js'
 import TrustLink from '../components/common/TrustLink'
 import OfficeAddress from '../components/common/OfficeAddress'
 import { mapLink } from '../utils/maps'
@@ -32,10 +33,7 @@ function Group({ title, kind, items, empty }) {
 }
 
 export default function Locations() {
-  usePageMeta(
-    'Locations',
-    'Corporate office in Bengaluru, offices in Bhubaneswar and Jagatsinghpur, and the Suntech Infra Consultancy construction office in Paradip, with mining operations in Keonjhar, Sundargarh, Jajpur and Mayurbhanj, Odisha.',
-  )
+  usePageMeta(pages.locations)
   return (
     <>
       <PageHeader

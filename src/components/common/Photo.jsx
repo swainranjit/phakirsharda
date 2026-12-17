@@ -35,6 +35,8 @@ export function Picture({ photo, sizes = '100vw', eager = false, className = '',
       <img
         src={photo.src}
         alt={alt ?? photo.alt}
+        width={photo.height ? photo.width : undefined}
+        height={photo.height}
         loading={eager ? 'eager' : 'lazy'}
         fetchPriority={eager ? 'high' : undefined}
         decoding="async"

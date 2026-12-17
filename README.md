@@ -341,6 +341,11 @@ server and apply spam protection.
 
 ## 10. SEO and performance
 
+**Implemented (Dec 2026):** see `SEO_IMPLEMENTATION_REPORT.md`. All titles, descriptions,
+canonicals and structured data live in `src/data/seo.js`. `npm run build` also generates
+`public/sitemap.xml`, `public/robots.txt` and the route rules in `public/.htaccess`, writes each
+route's `<head>` into `dist/`, and fails if any SEO check fails (`scripts/seo.mjs`).
+
 Launch requirements include:
 
 -   Unique page titles and meta descriptions

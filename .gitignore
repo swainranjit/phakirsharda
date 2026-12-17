@@ -27,3 +27,6 @@ dist-ssr
 .env
 .env.*
 !.env.example
+
+# Private working notes (local only)
+WHAT_WE_HAVE_DONE.md

@@ -5,13 +5,11 @@ import Photo, { Picture, RepresentativeLabel } from '../../components/common/Pho
 import Reveal from '../../components/common/Reveal'
 import EnquiryBand from '../../components/sections/EnquiryBand'
 import usePageMeta from '../../hooks/usePageMeta'
+import { pages } from '../../data/seo.js'
 import { businesses } from '../../data/businesses'
 
 export default function Businesses() {
-  usePageMeta(
-    'Our Businesses',
-    'Mining, construction, manufacturing, transportation and industrial training: the five businesses of Phakir Sarada Private Limited.',
-  )
+  usePageMeta(pages.businesses)
   return (
     <>
       <PageHeader

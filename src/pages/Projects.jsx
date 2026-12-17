@@ -5,16 +5,14 @@ import Reveal from '../components/common/Reveal'
 import EnquiryBand from '../components/sections/EnquiryBand'
 import ClientsSection from '../components/sections/ClientsSection'
 import usePageMeta from '../hooks/usePageMeta'
+import { pages } from '../data/seo.js'
 import { businesses, getBusiness } from '../data/businesses'
 import { projects, statusLabel } from '../data/projects'
 
 const sectorsWithProjects = businesses.filter((b) => projects.some((p) => p.sector === b.slug))
 
 export default function Projects() {
-  usePageMeta(
-    'Projects & Operations',
-    'Projects, operations and clients of Phakir Sarada Private Limited, including construction at Paradip and mining operations across four districts of Odisha.',
-  )
+  usePageMeta(pages.projects)
   const [filter, setFilter] = useState('all')
   const shown = filter === 'all' ? projects : projects.filter((p) => p.sector === filter)
 

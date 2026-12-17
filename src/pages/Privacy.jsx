@@ -1,13 +1,14 @@
 import Container from '../components/common/Container'
 import PageHeader from '../components/common/PageHeader'
 import usePageMeta from '../hooks/usePageMeta'
+import { pages } from '../data/seo.js'
 import { company } from '../data/site'
 import Reveal from '../components/common/Reveal'
 
 // DRAFT. Must be reviewed by a legal adviser (including against India's Digital Personal
 // Data Protection Act, 2023) and completed with real contact details before launch.
 export default function Privacy() {
-  usePageMeta('Privacy Notice', `How ${company.legalName} handles personal information submitted through this website.`)
+  usePageMeta(pages.privacy)
   return (
     <>
       <PageHeader breadcrumb={[{ label: 'Privacy notice' }]} eyebrow="Legal" title="Privacy notice" />

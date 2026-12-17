@@ -5,6 +5,7 @@ import Reveal from '../components/common/Reveal'
 import SectionHeading from '../components/common/SectionHeading'
 import EnquiryBand from '../components/sections/EnquiryBand'
 import usePageMeta from '../hooks/usePageMeta'
+import { pages } from '../data/seo.js'
 import { businesses } from '../data/businesses'
 import { company, miningDistricts, offices, trust } from '../data/site'
 import { leadership } from '../data/leadership'
@@ -24,10 +25,7 @@ const facts = [
 ]
 
 export default function About() {
-  usePageMeta(
-    'About Us',
-    'Phakir Sarada Private Limited is a diversified industrial company rooted in Odisha, working across mining, construction, manufacturing, transportation and industrial training.',
-  )
+  usePageMeta(pages.about)
   return (
     <>
       <PageHeader

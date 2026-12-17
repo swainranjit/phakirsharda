@@ -4,6 +4,7 @@ import Container from '../components/common/Container'
 import PageHeader from '../components/common/PageHeader'
 import Button from '../components/common/Button'
 import usePageMeta from '../hooks/usePageMeta'
+import { pages } from '../data/seo.js'
 import OfficeAddress from '../components/common/OfficeAddress'
 import { mapLink } from '../utils/maps'
 import ContactLinks from '../components/common/ContactLinks'
@@ -47,7 +48,7 @@ function Field({ id, label, required, error, children }) {
 }
 
 export default function Contact() {
-  usePageMeta('Contact & Business Enquiry', `Contact ${company.legalName}: business, training, vendor, partnership and careers enquiries.`)
+  usePageMeta(pages.contact)
   const [params] = useSearchParams()
   const requested = params.get('category')
   const initialCategory = enquiryCategories.includes(requested) ? requested : ''

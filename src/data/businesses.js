@@ -1,4 +1,4 @@
-import { constructionLocations, miningDistricts, trainingCentres } from './site'
+import { constructionLocations, miningDistricts, trainingCentres } from './site.js'
 
 // The five business verticals.
 // - `image`   branded placeholder (public/images/<folder>/placeholder.svg)
@@ -20,7 +20,7 @@ export const businesses = [
     pending: ['Commodities mined', 'Mine or site names in each district', 'Capabilities and equipment', 'Safety and compliance statements'],
     icon: '/icons/mining.svg',
     image: '/images/mining/placeholder.svg',
-    photo: { src: '/images/mining/mining-open-pit.webp', srcSmall: '/images/mining/mining-open-pit-800.webp', width: 1200, alt: 'Excavators and haul trucks working in an open-pit mine', representative: true, avif: true },
+    photo: { src: '/images/mining/mining-open-pit.webp', srcSmall: '/images/mining/mining-open-pit-800.webp', width: 1200, height: 675, alt: 'Excavators and haul trucks working in an open-pit mine', representative: true, avif: true },
   },
   {
     slug: 'construction',
@@ -35,7 +35,7 @@ export const businesses = [
     pending: ['Paradip project name, scope and status', 'Client permission to publish', 'Types of construction work undertaken', 'Project photographs'],
     icon: '/icons/construction.svg',
     image: '/images/construction/placeholder.svg',
-    photo: { src: '/images/construction/construction-steel-frame.webp', srcSmall: '/images/construction/construction-steel-frame-800.webp', width: 1600, alt: 'Cranes lifting steel trusses on a large industrial construction site', representative: true, avif: true },
+    photo: { src: '/images/construction/construction-steel-frame.webp', srcSmall: '/images/construction/construction-steel-frame-800.webp', width: 1600, height: 602, alt: 'Cranes lifting steel trusses on a large industrial construction site', representative: true, avif: true },
   },
   {
     slug: 'manufacturing',
@@ -48,7 +48,7 @@ export const businesses = [
     pending: ['Product categories', 'Facility location and details', 'Processes and quality approach'],
     icon: '/icons/manufacturing.svg',
     image: '/images/manufacturing/placeholder.svg',
-    photo: { src: '/images/manufacturing/manufacturing-floor.webp', srcSmall: '/images/manufacturing/manufacturing-floor-800.webp', width: 1000, alt: 'Automated machinery on a modern factory floor', representative: true, avif: true },
+    photo: { src: '/images/manufacturing/manufacturing-floor.webp', srcSmall: '/images/manufacturing/manufacturing-floor-800.webp', width: 1000, height: 667, alt: 'Automated machinery on a modern factory floor', representative: true, avif: true },
   },
   {
     slug: 'transportation',
@@ -62,7 +62,7 @@ export const businesses = [
     icon: '/icons/transportation.svg',
     image: '/images/transportation/placeholder.svg',
     // Source is only 395px wide (2x upscaled to 790px). Replace with a larger original when available.
-    photo: { src: '/images/transportation/truck-fleet.webp', width: 790, alt: 'A row of trucks parked at a loading yard', representative: true, avif: true },
+    photo: { src: '/images/transportation/truck-fleet.webp', width: 790, height: 468, alt: 'A row of trucks parked at a loading yard', representative: true, avif: true },
   },
   {
     slug: 'industrial-training',
@@ -90,6 +90,7 @@ export const businesses = [
       src: '/images/training/industrial-knowledge-transfer.webp',
       srcSmall: '/images/training/industrial-knowledge-transfer-768.webp',
       width: 1200,
+      height: 800,
       smallWidth: 768,
       avif: true,
       alt: 'Industrial Knowledge Transfer badge: Data Engineering, Data Science, Data Analyst, Cloud Computing & Testing, VMware Administration, Windows Administration and Red Hat Linux Administration',
